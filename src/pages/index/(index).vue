@@ -1,16 +1,17 @@
 <script setup lang="ts">
-import Demo from "@/components/Demo.vue";
+import AppUtilsDemo from "@/components/app/utils/Demo.vue";
+import { useAppEmitter } from "@/use/emitters/use-app-emitter";
 import { useUtils } from "@/use/utils/use-utils";
 
+const emitter$ = useAppEmitter();
 const $$ = useUtils();
-const ok = () => {
-  $$.onDebug({ x: $$.random(100) });
-};
 </script>
 <template>
   <q-page class="flex flex-center">
-    <div class="row items-center t-gap-2">
-      <Demo />
+    <div class="column items-center t-gap-5">
+      <AppUtilsDemo class="*t-w-[555px] t-bg-sky-100" />
+      <AppUtilsDemo class="*t-w-[555px] t-bg-lime-100" />
+      <AppUtilsDemo class="*t-w-[555px] t-bg-red-100" />
 
       <q-btn
         class="q-mt-md"
@@ -19,7 +20,12 @@ const ok = () => {
         label="📃 Second Page"
         no-caps
       />
-      <q-btn @click="ok" class="q-mt-md" color="secondary" label="Ok" />
+      <q-btn
+        class="q-mt-md"
+        color="secondary"
+        label="ok"
+        @click="emitter$.next({ type: 'foo:1', payload: $$.random(100) })"
+      />
     </div>
   </q-page>
 </template>

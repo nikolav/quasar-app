@@ -3,13 +3,13 @@ import get from "lodash-es/get";
 import isEmpty from "lodash-es/isEmpty";
 import random from "lodash-es/random";
 import set from "lodash-es/set";
+import reduce from "lodash-es/reduce";
 
 import { onDebug } from "@/utils/on-debug/on-debug";
 
-const _cp = Object.assign.bind(Object);
-
 export const utils = {
   // lodash
+  reduce,
   each,
   get,
   isEmpty,
@@ -18,7 +18,7 @@ export const utils = {
 
   // core
   core: {
-    cp: _cp,
+    cp: Object.assign.bind(Object),
   },
 
   // local

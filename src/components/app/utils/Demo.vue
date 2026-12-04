@@ -8,7 +8,7 @@ const $$ = useUtils();
 
 <template>
   <div
-    class="t-text-red-500 *t-italic md:t-text-shadow-sm t-font-app-comic text-h5"
+    class="t-text-red-500 *t-italic md:t-text-shadow-sm t-font-app-comic text-h4"
   >
     <slot> component:demo:[{{ $$.random(10) }}] </slot>
   </div>
