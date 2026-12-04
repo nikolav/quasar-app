@@ -9,7 +9,7 @@ const ok = () => {
 </script>
 <template>
   <q-page class="flex flex-center">
-    <div class="row items-center">
+    <div class="row items-center t-gap-2">
       <Demo />
 
       <q-btn
