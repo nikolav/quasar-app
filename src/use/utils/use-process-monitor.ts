@@ -1,6 +1,6 @@
 import { shallowRef } from "vue";
 
-import type { TFunction, TMaybeAsync, TNullish } from "@/types";
+import type { TNullish, TFunction, TFnMaybeAsync } from "@/types";
 import { useUtils } from "@/use/utils/use-utils";
 
 export const useProcessMonitor = () => {
@@ -32,10 +32,7 @@ export const useProcessMonitor = () => {
   };
 
   // handle status flags for fn that resolves a value, or throws
-  const exec = async <T = unknown>(
-    f: () => TMaybeAsync<T>,
-    present = false,
-  ) => {
+  const exec = async <T = unknown>(f: TFnMaybeAsync<T>, present = false) => {
     begin();
     try {
       return await $$.resolved<T>(f(), present);
