@@ -10,9 +10,9 @@ const $$ = useUtils();
 <template>
   <q-page class="flex flex-center">
     <div class="column items-center t-gap-5">
-      <AppUtilsDemo class="*t-w-[555px] t-bg-sky-100" />
-      <AppUtilsDemo class="*t-w-[555px] t-bg-lime-100" />
-      <AppUtilsDemo class="*t-w-[555px] t-bg-red-100" />
+      <AppUtilsDemo class="*t-w-[555px] !t-bg-sky-100" />
+      <AppUtilsDemo class="*t-w-[555px] !t-bg-lime-100" />
+      <AppUtilsDemo class="*t-w-[555px] !t-bg-red-100" />
 
       <q-btn
         class="q-mt-md"
