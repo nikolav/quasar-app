@@ -16,16 +16,17 @@ const $$ = useUtils();
 
       <q-btn
         class="q-mt-md"
+        color="secondary"
+        label="ok"
+        @click="emitter$.next({ type: 'foo:1', payload: $$.random(100) })"
+      />
+
+      <q-btn
+        class="q-mt-md"
         color="primary"
         to="/second"
         label="📃 Second Page"
         no-caps
-      />
-      <q-btn
-        class="q-mt-md"
-        color="secondary"
-        label="ok"
-        @click="emitter$.next({ type: 'foo:1', payload: $$.random(100) })"
       />
     </div>
   </q-page>
