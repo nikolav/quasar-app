@@ -1,3 +1,4 @@
 export * from "./common.types";
 export * from "./json.types";
 export * from "./events.types";
+export * from "./components.types";

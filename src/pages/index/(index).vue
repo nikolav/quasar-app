@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import AppUtilsDemo from "@/components/app/utils/Demo.vue";
 import { useAppEmitter } from "@/use/emitters/use-app-emitter";
 import { useUtils } from "@/use/utils/use-utils";
+
+import AppUtilsDemo from "@/components/app/utils/Demo.vue";
 
 const emitter$ = useAppEmitter();
 const $$ = useUtils();
