@@ -11,6 +11,15 @@ importers:
       '@quasar/extras':
         specifier: ^2.1.0
         version: 2.1.0
+      '@vueuse/components':
+        specifier: ^15.1.0
+        version: 15.1.0(vue@3.5.47(typescript@6.0.3))
+      '@vueuse/core':
+        specifier: ^15.1.0
+        version: 15.1.0(vue@3.5.47(typescript@6.0.3))
+      '@vueuse/rxjs':
+        specifier: ^15.1.0
+        version: 15.1.0(rxjs@7.8.2)(vue@3.5.47(typescript@6.0.3))
       lodash-es:
         specifier: ^4.18.1
         version: 4.18.1
@@ -20,6 +29,9 @@ importers:
       quasar:
         specifier: ^2.36.0
         version: 2.36.0
+      rxjs:
+        specifier: ^7.8.2
+        version: 7.8.2
       vue:
         specifier: ^3.5.22
         version: 3.5.47(typescript@6.0.3)
@@ -688,6 +700,9 @@ packages:
   '@types/node@22.20.7':
     resolution: {integrity: sha512-F/Mcc4pD3YwXQCG50hb8BjB5RmrOere6hge7n2XHf0V8tpkZOVEjwYv9Ql7n0MpMn8Bv7+q12P9w6UHsBm0Sfw==}
 
+  '@types/web-bluetooth@0.0.22':
+    resolution: {integrity: sha512-4O7kU0Ut0irZvFyk3EvgDrzFYBQI80Puhkb65I7eV6WTZX4iOo5zoDrEfjDBRB7x5Stz31csoHO4hAjSiRTALw==}
+
   '@vitejs/plugin-vue@6.1.1':
     resolution: {integrity: sha512-ESHe2nVa454xILK3YHLF0NCbtk6CMib3VdxAcGuyis1P6amD5WtTxkPXrQc6s6NtGzqz/Nf9aNA22wJJA8rK7g==}
     engines: {node: ^20.19.0 || >=22.12.0}
@@ -767,6 +782,35 @@ packages:
 
   '@vue/shared@3.5.47':
     resolution: {integrity: sha512-MrIBiAoWPEs9NBg2ZElTghaUMDfpVL+Zbogw31saY9vmHXShBncOAUzuYkAVASRWB3AsDhgCcn8L9LDG7Lez2Q==}
+
+  '@vueuse/components@15.1.0':
+    resolution: {integrity: sha512-ZZt5aIC/E1Qcbj7gReiHQNBa7MV5aEiGUO75x/gua0NKDYndf7iBDJTIiVmOSBDyDX/RC1CQUz2EXNLcqvLsUw==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      vue: ^3.5.0
+
+  '@vueuse/core@15.1.0':
+    resolution: {integrity: sha512-OuZ5ecLw/sikX0HFjlJM/p/PkfL0567Ntfov9G0jYlw92QqZpPVikZOoB1Mpe4unZ+7E/QQ+uFpEgAjj2FYRbw==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      vue: ^3.5.0
+
+  '@vueuse/metadata@15.1.0':
+    resolution: {integrity: sha512-yHKFelRTdQdp7vdjXXEw68Wh9v8OgyxWm1v1aHbGM6Z4qbqHhB6QgB8MTNB76pZYh22wPeALCdr8qjShlxPBHA==}
+    engines: {node: '>=22'}
+
+  '@vueuse/rxjs@15.1.0':
+    resolution: {integrity: sha512-LJt9oP89sDlBXeoKEARHnV4eauEZutZQIHPS9HEqPzIbm42bPSrUl2uk5XI3u5B4d8/X/ZnsUBZIPjcxNoNGMA==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      rxjs: '>=6.0.0'
+      vue: ^3.5.0
+
+  '@vueuse/shared@15.1.0':
+    resolution: {integrity: sha512-JAbQLO+vOULt8MPR4oRbvstBuztTTMIX4LOfCGeBvp9JSgj5OppZDing3gKDrmlyUQvYYFSPIX4dxkfJgdsxWQ==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      vue: ^3.5.0
 
   acorn-jsx@5.3.2:
     resolution: {integrity: sha512-rq9s+JNhf0IChjtDXxllJ7g41oZk5SlXtp0LHwyA5cejwn7vKmKp4pPri6YEePv2PU65sAsegbXtIinmDFDXgQ==}
@@ -2320,6 +2364,8 @@ snapshots:
     dependencies:
       undici-types: 6.21.0
 
+  '@types/web-bluetooth@0.0.22': {}
+
   '@vitejs/plugin-vue@6.1.1(vite@8.3.8(@types/node@22.20.7)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@6.0.3))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
@@ -2438,6 +2484,31 @@ snapshots:
       '@vue/shared': 3.5.47
 
   '@vue/shared@3.5.47': {}
+
+  '@vueuse/components@15.1.0(vue@3.5.47(typescript@6.0.3))':
+    dependencies:
+      '@vueuse/core': 15.1.0(vue@3.5.47(typescript@6.0.3))
+      '@vueuse/shared': 15.1.0(vue@3.5.47(typescript@6.0.3))
+      vue: 3.5.47(typescript@6.0.3)
+
+  '@vueuse/core@15.1.0(vue@3.5.47(typescript@6.0.3))':
+    dependencies:
+      '@types/web-bluetooth': 0.0.22
+      '@vueuse/metadata': 15.1.0
+      '@vueuse/shared': 15.1.0(vue@3.5.47(typescript@6.0.3))
+      vue: 3.5.47(typescript@6.0.3)
+
+  '@vueuse/metadata@15.1.0': {}
+
+  '@vueuse/rxjs@15.1.0(rxjs@7.8.2)(vue@3.5.47(typescript@6.0.3))':
+    dependencies:
+      '@vueuse/shared': 15.1.0(vue@3.5.47(typescript@6.0.3))
+      rxjs: 7.8.2
+      vue: 3.5.47(typescript@6.0.3)
+
+  '@vueuse/shared@15.1.0(vue@3.5.47(typescript@6.0.3))':
+    dependencies:
+      vue: 3.5.47(typescript@6.0.3)
 
   acorn-jsx@5.3.2(acorn@8.19.0):
     dependencies:

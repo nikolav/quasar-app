@@ -1,6 +1,6 @@
 <template>
   <q-page class="flex flex-center">
-    <q-btn color="secondary" to="/" label="Go to Index Page" no-caps />
+    <q-btn color="secondary" to="/" no-caps> 🏠 Index Page </q-btn>
   </q-page>
 </template>
 

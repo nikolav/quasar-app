@@ -1,18 +1,25 @@
 <script setup lang="ts">
-import { default as Demo } from "@/components/Demo.vue";
+import Demo from "@/components/Demo.vue";
+import { useUtils } from "@/use/utils/use-utils";
+
+const $$ = useUtils();
+const ok = () => {
+  $$.onDebug({ x: $$.random(100) });
+};
 </script>
 <template>
   <q-page class="flex flex-center">
-    <div class="column items-center">
+    <div class="row items-center">
       <Demo />
 
       <q-btn
         class="q-mt-md"
         color="primary"
         to="/second"
-        label="Go to Second Page"
+        label="📃 Second Page"
         no-caps
       />
+      <q-btn @click="ok" class="q-mt-md" color="secondary" label="Ok" />
     </div>
   </q-page>
 </template>

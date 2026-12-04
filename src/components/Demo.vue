@@ -7,5 +7,7 @@ const $$ = useUtils();
 </script>
 
 <template>
-  <div class="text-italic">component:demo:[{{ $$.random(10) }}]</div>
+  <div class="text-italic">
+    <slot> component:demo:[{{ $$.random(10) }}] </slot>
+  </div>
 </template>
