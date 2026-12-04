@@ -34,6 +34,7 @@
     "@types/node": "^22.19.11",
     "autoprefixer": "^10.4.27",
     "postcss": "^8.5.8",
+    "sass": "^1.108.2",
     "typescript": "^6.0.0",
     "vue-tsc": "^3.3.3"
   },

@@ -1,0 +1,64 @@
+@layer app-base {
+  body {
+    font-family: var(--app-ff-base, inherit);
+  }
+
+  ul[role="list"],
+  ol[role="list"] {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  a:not([class]) {
+    text-decoration-skip-ink: auto;
+  }
+
+  img,
+  picture,
+  video,
+  canvas {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  svg {
+    max-width: 100%;
+  }
+
+  code,
+  pre,
+  kbd,
+  samp {
+    font-family: var(--app-ff-mono, monospace);
+    font-size: 1em;
+  }
+
+  ::selection {
+    background: #b3d4fc;
+    color: #000;
+    text-shadow: none;
+  }
+
+  :is(.body--dark, .theme-dark) ::selection {
+    background: rgba(59, 130, 246, 0.45);
+    color: #ffffff;
+    text-shadow: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:focus-within {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
