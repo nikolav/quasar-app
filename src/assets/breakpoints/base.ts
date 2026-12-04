@@ -6,6 +6,7 @@ export const displayDefaults = {
     md: 960,
     lg: 1280,
     xl: 1920,
+    xxl: 2560,
     "2xl": 2560,
   },
 };
