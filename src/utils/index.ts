@@ -25,3 +25,5 @@ export const utils = {
   onDebug,
   cloned: structuredClone.bind(null),
 };
+
+export type TCommonUtils = typeof utils;
