@@ -1,5 +1,5 @@
 import { InjectionKey } from "vue";
 
-import { $$ } from "@/utils";
+import { utils } from "@/utils";
 
-export const TOKEN_APP_COMMON_UTILS = <InjectionKey<typeof $$>>Symbol();
+export const TOKEN_APP_COMMON_UTILS = <InjectionKey<typeof utils>>Symbol();

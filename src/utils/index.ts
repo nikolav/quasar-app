@@ -5,7 +5,7 @@ import set from "lodash-es/set";
 
 const _cp = Object.assign.bind(Object);
 
-export const $$ = {
+export const utils = {
   // lodash
   get,
   isEmpty,
