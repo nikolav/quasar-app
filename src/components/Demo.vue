@@ -1,8 +1,7 @@
 <script setup lang="ts">
-import { TOKEN_APP_COMMON_UTILS } from "@/keys";
-import { inject } from "vue";
+import { useUtils } from "@/use/utils/use-utils";
 
-const $$ = inject(TOKEN_APP_COMMON_UTILS)!;
+const $$ = useUtils();
 
 // @@eos
 </script>

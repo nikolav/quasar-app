@@ -12,8 +12,11 @@ export const $$ = {
   random,
   set,
 
-  //
+  // core
   core: {
     cp: _cp,
   },
+
+  // local
+  cloned: structuredClone.bind(null),
 };
