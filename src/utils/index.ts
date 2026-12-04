@@ -1,0 +1,19 @@
+import get from "lodash-es/get";
+import isEmpty from "lodash-es/isEmpty";
+import random from "lodash-es/random";
+import set from "lodash-es/set";
+
+const _cp = Object.assign.bind(Object);
+
+export const $$ = {
+  // lodash
+  get,
+  isEmpty,
+  random,
+  set,
+
+  //
+  core: {
+    cp: _cp,
+  },
+};
