@@ -20,8 +20,8 @@ export default {
 
   // Keep empty unless you *need* dynamic class support
   safelist: [
-    { pattern: /^(bg|text|border|ring|outline|divide)-q-(.+)$/ },
-    { pattern: /^(bg|text|border|ring|outline|divide)-q-(.+)\/\d+$/ },
+    { pattern: /^t-(bg|text|border|ring|outline|divide)-q-(.+)$/ },
+    { pattern: /^t-(bg|text|border|ring|outline|divide)-q-(.+)\/\d+$/ },
   ],
 
   // Keep empty unless you intentionally want to prevent some utilities
