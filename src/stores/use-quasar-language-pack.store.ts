@@ -84,6 +84,7 @@ export const useStoreQuasarLanguagePack = defineStore("q-language-pack", () => {
   return {
     set: setLanguagePack,
     pack,
+    packages,
   };
 });
 
