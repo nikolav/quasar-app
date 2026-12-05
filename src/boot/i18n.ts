@@ -1,6 +1,5 @@
 import { defineBoot } from "#q-app";
 import { createI18n } from "vue-i18n";
-import get_ from "lodash-es/get";
 
 import messages from "@/i18n";
 
@@ -27,8 +26,8 @@ declare module "vue-i18n" {
 /* eslint-enable @typescript-eslint/no-empty-object-type */
 export default defineBoot(({ app }) => {
   const i18n = createI18n<{ message: MessageSchema }, MessageLanguages>({
-    locale: get_(config, "locale.defaultLocale", "sr-Latn"),
-    fallbackLocale: "sr-Latn",
+    locale: config.locale.defaultLocale ?? "sr-Latn",
+    // fallbackLocale: "en-US",
     legacy: false,
     messages,
   });

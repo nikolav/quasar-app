@@ -1,1 +1,1 @@
-export const reQPackName = /\/([^/]+)\.js$/;
+export const reQPackName = /([^/]+)\.js$/;
