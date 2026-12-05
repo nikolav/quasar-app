@@ -11,7 +11,7 @@ export default defineConfig((ctx) => {
     // app boot file (/src/boot)
     // --> boot files are part of "main.js"
     // https://v2.quasar.dev/quasar-cli-vite/boot-files
-    boot: ["i18n", "app-common-utils", "app-emitter", "app-config"],
+    boot: ["i18n", "app-common-utils", "app-emitter", "app-config", "display"],
 
     // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#css
     css: ["tailwind.css", "app.scss"],
@@ -91,7 +91,12 @@ export default defineConfig((ctx) => {
 
     // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#framework
     framework: {
-      config: {},
+      config: {
+        screen: {
+          // #https://quasar.dev/options/screen-plugin#body-classes
+          bodyClasses: true,
+        },
+      },
 
       // iconSet: 'material-icons', // Quasar icon set
       // lang: 'en-US',
@@ -104,7 +109,7 @@ export default defineConfig((ctx) => {
       // directives: [],
 
       // Quasar plugins
-      plugins: [],
+      plugins: ["Meta", "Screen", "Lang", "Dark"],
     },
 
     // animations: 'all', // --- includes all animations

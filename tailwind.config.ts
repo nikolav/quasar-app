@@ -41,7 +41,10 @@ export default {
       colors: {
         current: "currentColor",
         transparent: "transparent",
-        q: {},
+        q: {
+          primary:
+            "color-mix(in srgb, var(--q-primary) calc(<alpha-value> * 100%), transparent)",
+        },
       },
 
       fontFamily: {

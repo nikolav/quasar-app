@@ -1,10 +1,16 @@
+import difference from "lodash-es/difference";
 import each from "lodash-es/each";
 import every from "lodash-es/every";
+import filter from "lodash-es/filter";
 import find from "lodash-es/find";
+import findIndex from "lodash-es/findIndex";
+import first from "lodash-es/first";
 import get from "lodash-es/get";
 import hasPath from "lodash-es/has";
+import indexOf from "lodash-es/indexOf";
 import isEmpty from "lodash-es/isEmpty";
 import keys from "lodash-es/keys";
+import last from "lodash-es/last";
 import noop from "lodash-es/noop";
 import omit from "lodash-es/omit";
 import pick from "lodash-es/pick";
@@ -12,6 +18,7 @@ import random from "lodash-es/random";
 import reduce from "lodash-es/reduce";
 import sample from "lodash-es/sample";
 import set from "lodash-es/set";
+import size from "lodash-es/size";
 import some from "lodash-es/some";
 import transform from "lodash-es/transform";
 import trim from "lodash-es/trim";
@@ -30,6 +37,13 @@ import { copy } from "./copy/copy";
 
 export const utils = {
   // lodash
+  indexOf,
+  findIndex,
+  size,
+  last,
+  first,
+  difference,
+  filter,
   find,
   every,
   hasPath,
