@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { useAppEmitter } from "@/use/emitters/use-app-emitter";
 import { useUtils } from "@/use/utils/use-utils";
+import { useI18n } from "vue-i18n";
 
-import AppUtilsDemo from "@/components/app/utils/Demo.vue";
+const { locale } = useI18n();
 
 const emitter$ = useAppEmitter();
 const $$ = useUtils();
@@ -10,10 +11,12 @@ const $$ = useUtils();
 <template>
   <q-page class="flex flex-center">
     <div class="column items-center t-gap-5">
-      <AppUtilsDemo class="*t-w-[555px] !t-bg-sky-100" />
-      <AppUtilsDemo class="*t-w-[555px] !t-bg-lime-100" />
-      <AppUtilsDemo class="*t-w-[555px] !t-bg-red-100" />
-
+      <div class="t-flex t-items-center t-gap-2">
+        <span>{{ $t("hello") }}</span>
+        <q-btn label="sr" @click="locale = 'sr-Latn'" />
+        <q-btn label="sr-Cyrl" @click="locale = 'sr-Cyrl'" />
+        <q-btn label="en" @click="locale = 'en-US'" />
+      </div>
       <q-btn
         class="q-mt-md"
         color="secondary"

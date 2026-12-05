@@ -1,9 +1,13 @@
 import { defineBoot } from "#q-app";
 import { createI18n } from "vue-i18n";
+import get_ from "lodash-es/get";
 
 import messages from "@/i18n";
 
+import { config } from "@/config/app-config";
+
 export type MessageLanguages = keyof typeof messages;
+
 // Type-define 'en-US' as the master schema for the resource
 export type MessageSchema = (typeof messages)["en-US"];
 
@@ -19,11 +23,12 @@ declare module "vue-i18n" {
   // define the number format schema
   export interface DefineNumberFormat {}
 }
-/* eslint-enable @typescript-eslint/no-empty-object-type */
 
+/* eslint-enable @typescript-eslint/no-empty-object-type */
 export default defineBoot(({ app }) => {
   const i18n = createI18n<{ message: MessageSchema }, MessageLanguages>({
-    locale: "en-US",
+    locale: get_(config, "locale.defaultLocale", "sr-Latn"),
+    fallbackLocale: "sr-Latn",
     legacy: false,
     messages,
   });

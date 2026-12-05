@@ -1,6 +1,6 @@
-import { defineStore, acceptHMRUpdate } from 'pinia';
+import { defineStore, acceptHMRUpdate } from "pinia";
 
-export const useCounterStore = defineStore('counter', {
+export const useExampleCounterStore = defineStore("example-counter", {
   state: () => ({
     counter: 0,
   }),
@@ -17,5 +17,7 @@ export const useCounterStore = defineStore('counter', {
 });
 
 if (import.meta.hot) {
-  import.meta.hot.accept(acceptHMRUpdate(useCounterStore, import.meta.hot));
+  import.meta.hot.accept(
+    acceptHMRUpdate(useExampleCounterStore, import.meta.hot),
+  );
 }

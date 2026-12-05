@@ -1,5 +1,11 @@
-import enUS from './en-US';
+import enUS from "./en-US";
+import srLatn from "./sr-Latn";
+import srCyrl from "./sr-Cyrl";
 
-export default {
-  'en-US': enUS
+const messages = {
+  "en-US": enUS,
+  "sr-Latn": srLatn,
+  "sr-Cyrl": srCyrl,
 };
+
+export default messages;

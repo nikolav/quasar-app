@@ -1,10 +1,22 @@
 import each from "lodash-es/each";
+import every from "lodash-es/every";
+import find from "lodash-es/find";
 import get from "lodash-es/get";
+import hasPath from "lodash-es/has";
 import isEmpty from "lodash-es/isEmpty";
-import random from "lodash-es/random";
-import set from "lodash-es/set";
-import reduce from "lodash-es/reduce";
+import keys from "lodash-es/keys";
 import noop from "lodash-es/noop";
+import omit from "lodash-es/omit";
+import pick from "lodash-es/pick";
+import random from "lodash-es/random";
+import reduce from "lodash-es/reduce";
+import sample from "lodash-es/sample";
+import set from "lodash-es/set";
+import some from "lodash-es/some";
+import transform from "lodash-es/transform";
+import trim from "lodash-es/trim";
+import unset from "lodash-es/unset";
+import values from "lodash-es/values";
 
 import { onDebug } from "./on-debug/on-debug";
 import { isPresent } from "./is-present/is-present";
@@ -13,9 +25,23 @@ import { single$ } from "./obs/single/single";
 import { window$ } from "./obs/window/window";
 import { resolved } from "./obs/resolved/resolved";
 import { StatusResult } from "../lib/status-result";
+import { hasOwn } from "./has-own/has-own";
+import { copy } from "./copy/copy";
 
 export const utils = {
   // lodash
+  find,
+  every,
+  hasPath,
+  keys,
+  omit,
+  pick,
+  sample,
+  some,
+  transform,
+  trim,
+  unset,
+  values,
   noop,
   reduce,
   each,
@@ -26,10 +52,13 @@ export const utils = {
 
   // core
   core: {
-    cp: Object.assign.bind(Object),
+    cp: copy,
+    owns: hasOwn,
   },
 
   // etc.
+  True: () => true,
+  False: () => false,
   res: StatusResult.init.bind(StatusResult),
   isPresent,
   onDebug,
