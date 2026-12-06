@@ -12,10 +12,11 @@ export const useKeyData = <TData = unknown>(
 
   const cache = ref(initial);
 
+  const d = (key: TNullish<string>) =>
+    $$.isPresent(key) ? cache.value[key] : undefined;
+
   const key = shallowRef<TNullish<string>>();
-  const data = computed(() =>
-    $$.isPresent(key.value) ? cache.value[key.value] : undefined,
-  );
+  const data = computed(() => d(key.value));
 
   const keys = computed(() => $$.keys(cache.value));
 
@@ -24,11 +25,10 @@ export const useKeyData = <TData = unknown>(
   };
 
   const rm = (...keysToRm: string[]) => {
-    const c = cache.value;
     cache.value = $$.reduce(
       $$.difference(keys.value, keysToRm),
       (res, key) => {
-        res[key] = c[key]!;
+        res[key] = d(key)!;
         return res;
       },
       <TDataCache<TData>>{},

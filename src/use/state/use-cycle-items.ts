@@ -96,6 +96,9 @@ export const useCycleItems = <TNode = TJsonData>(
     current.value = $$.find(items, (node) => key === options.key(node));
   };
 
+  const has = (key: TJsonLiteral) =>
+    $$.some(items, (node) => key === options.key(node));
+
   return {
     current,
     currentKey,
@@ -109,5 +112,8 @@ export const useCycleItems = <TNode = TJsonData>(
     prev,
     active,
     random,
+
+    // query
+    has,
   };
 };

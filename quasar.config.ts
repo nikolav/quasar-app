@@ -91,7 +91,9 @@ export default defineConfig((ctx) => {
 
     // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#framework
     framework: {
-      // cssAddon: true,
+      // #https://quasar.dev/style/spacing#flex-addons
+      cssAddon: true,
+
       config: {
         dark: "auto",
         screen: {
