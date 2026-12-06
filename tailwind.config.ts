@@ -4,13 +4,13 @@ import pluginContainerQueries from "@tailwindcss/container-queries";
 import pluginTypography from "@tailwindcss/typography";
 import reduce from "lodash-es/reduce";
 
-import { darkRootClass } from "./src/config/vars.env.public";
+import { darkRootClass, twPrefix } from "./src/config/vars.env.public";
 import { displayDefaults } from "./src/assets/breakpoints";
 
 export default {
   darkMode: ["selector", `.${darkRootClass}`],
 
-  prefix: "t-",
+  prefix: twPrefix,
 
   corePlugins: {
     preflight: false,
@@ -41,10 +41,30 @@ export default {
       colors: {
         current: "currentColor",
         transparent: "transparent",
-        q: {
-          primary:
-            "color-mix(in srgb, var(--q-primary) calc(<alpha-value> * 100%), transparent)",
-        },
+        q: reduce(
+          [
+            "primary",
+            "secondary",
+            "accent",
+
+            "positive",
+            "negative",
+            "info",
+            "warning",
+
+            "dark",
+            "dark-page",
+
+            "primary-variant",
+            "ui",
+          ],
+          (res, color) => {
+            res[color] =
+              `color-mix(in srgb, var(--q-${color}) calc(<alpha-value> * 100%), transparent)`;
+            return res;
+          },
+          <any>{},
+        ),
       },
 
       fontFamily: {

@@ -12,9 +12,9 @@ const $$ = useUtils();
 <template>
   <q-page class="flex flex-center">
     <div class="column items-center t-gap-5">
-      <div class="t-flex t-items-center t-gap-2">
+      <div class="t-flex t-items-center t-gap-2 dark:!t-bg-red-500">
         <span>{{ $t("hello") }}</span>
-        <q-btn label="sr" @click="locale = 'sr-Latn'" />
+        <q-btn color="primary" label="sr" @click="locale = 'sr-Latn'" />
         <q-btn label="sr-Cyrl" @click="locale = 'sr-Cyrl'" />
         <q-btn label="en" @click="locale = 'en-US'" />
       </div>

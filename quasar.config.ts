@@ -92,10 +92,13 @@ export default defineConfig((ctx) => {
     // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#framework
     framework: {
       config: {
+        dark: "auto",
         screen: {
           // #https://quasar.dev/options/screen-plugin#body-classes
           bodyClasses: true,
         },
+        // #https://quasar.dev/style/color-palette#brand-api
+        // brand: {},
       },
 
       // iconSet: 'material-icons', // Quasar icon set
@@ -112,9 +115,9 @@ export default defineConfig((ctx) => {
       plugins: ["Meta", "Screen", "Lang", "Dark"],
     },
 
-    // animations: 'all', // --- includes all animations
+    // animations: "all", // --- includes all animations
     // https://v2.quasar.dev/options/animations
-    animations: [],
+    animations: ["fadeIn", "fadeOut", "headShake"],
 
     // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#sourcefiles
     // sourceFiles: {
