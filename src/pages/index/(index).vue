@@ -17,6 +17,7 @@ const $$ = useUtils();
         <q-btn color="primary" label="sr" @click="locale = 'sr-Latn'" />
         <q-btn label="sr-Cyrl" @click="locale = 'sr-Cyrl'" />
         <q-btn label="en" @click="locale = 'en-US'" />
+        <q-icon name="local:location" size="2rem" />
       </div>
       <q-btn
         class="q-mt-md"
