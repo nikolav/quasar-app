@@ -1,3 +1,5 @@
+@use "sass:map";
+
 // Quasar Sass (& SCSS) Variables
 // --------------------------------------------------
 // To customize the look and feel of this app, you can override
@@ -57,6 +59,17 @@ $dark-page-dark: #1a1c1e;
 $primary-variant-dark: #5335c0;
 $ui-dark: #091322;
 
+$custom-brands: (
+  "primary-variant": (
+    "auto": $primary-variant,
+    "dark": $primary-variant-dark,
+  ),
+  "ui": (
+    "auto": $ui,
+    "dark": $ui-dark,
+  ),
+);
+
 :root {
   --q-primary-variant: #{$primary-variant};
   --q-ui: #{$ui};
@@ -77,4 +90,21 @@ body.body--dark {
 
   --q-primary-variant: #{$primary-variant-dark};
   --q-ui: #{$ui-dark};
+}
+
+// use custom brand colors for components
+// #https://quasar.dev/style/color-palette#adding-your-own-colors
+@each $col, $shades in $custom-brands {
+  .text-#{$col} {
+    color: map-get($shades, "auto") !important;
+    body.body--dark & {
+      color: map-get($shades, "dark") !important;
+    }
+  }
+  .bg-#{$col} {
+    background-color: map-get($shades, "auto") !important;
+    body.body--dark & {
+      background-color: map-get($shades, "dark") !important;
+    }
+  }
 }
