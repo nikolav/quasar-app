@@ -31,9 +31,10 @@ const $$ = useUtils();
         <q-btn label="en" @click="locale = 'en-US'" />
       </div>
       <q-btn
-        class="q-mt-md"
+        class="q-mt-md text-on-surface"
         label="ok"
         @click="emitter$.next({ type: 'foo:1', payload: $$.random(100) })"
+        color="surface"
       />
 
       <q-btn
@@ -41,7 +42,6 @@ const $$ = useUtils();
         :to="{ name: 'about' }"
         label="📃 Second Page"
         no-caps
-        color="primary-variant"
       />
     </div>
   </q-page>
