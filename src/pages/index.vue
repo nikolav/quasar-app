@@ -2,7 +2,10 @@
 import EssentialLink, {
   type EssentialLinkProps,
 } from "@/components/EssentialLink.vue";
+import { useAppConfig } from "@/use/config/use-app-config";
 import { useToggleFlag } from "@/use/utils/use-toggle-flag";
+
+const confing = useAppConfig();
 
 const linksList: EssentialLinkProps[] = [
   {
@@ -84,7 +87,11 @@ const toggleDrawer = useToggleFlag();
     </q-drawer>
 
     <q-page-container>
-      <router-view />
+      <router-view v-slot="cx">
+        <transition :name="confing.app.defaultRouteTransition">
+          <component :is="cx.Component" />
+        </transition>
+      </router-view>
     </q-page-container>
   </q-layout>
 </template>

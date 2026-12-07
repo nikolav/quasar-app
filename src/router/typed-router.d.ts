@@ -36,19 +36,19 @@ declare module 'vue-router/auto-routes' {
       '/',
       Record<never, never>,
       Record<never, never>,
-      | '//(index)'
-      | '//second'
+      | 'about'
+      | 'index'
     >,
-    '//(index)': RouteRecordInfo<
-      '//(index)',
+    'index': RouteRecordInfo<
+      'index',
       '/',
       Record<never, never>,
       Record<never, never>,
       | never
     >,
-    '//second': RouteRecordInfo<
-      '//second',
-      '/second',
+    'about': RouteRecordInfo<
+      'about',
+      '/about',
       Record<never, never>,
       Record<never, never>,
       | never
@@ -76,24 +76,24 @@ declare module 'vue-router/auto-routes' {
     'src/pages/index.vue': {
       routes:
         | '/'
-        | '//(index)'
-        | '//second'
+        | 'about'
+        | 'index'
       views:
         | 'default'
       pathParamNames:
         | never
     }
-    'src/pages/index/(index).vue': {
+    'src/pages/index/(home).vue': {
       routes:
-        | '//(index)'
+        | 'index'
       views:
         | never
       pathParamNames:
         | never
     }
-    'src/pages/index/second.vue': {
+    'src/pages/index/about.vue': {
       routes:
-        | '//second'
+        | 'about'
       views:
         | never
       pathParamNames:

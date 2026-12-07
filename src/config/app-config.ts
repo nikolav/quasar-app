@@ -2,6 +2,9 @@ import { darkRootClass } from "./vars.env.public";
 
 export const config = {
   FOO: "BAR",
+  app: {
+    defaultRouteTransition: "route-transition-blur",
+  },
   theme: {
     darkRootClass,
   },

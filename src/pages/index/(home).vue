@@ -4,6 +4,10 @@ import { useI18n } from "vue-i18n";
 import { useAppEmitter } from "@/use/emitters/use-app-emitter";
 import { useUtils } from "@/use/utils/use-utils";
 
+definePage({
+  name: "index",
+});
+
 const { locale } = useI18n();
 
 const emitter$ = useAppEmitter();
@@ -34,7 +38,7 @@ const $$ = useUtils();
 
       <q-btn
         class="q-mt-md"
-        to="/second"
+        :to="{ name: 'about' }"
         label="📃 Second Page"
         no-caps
         color="primary-variant"
