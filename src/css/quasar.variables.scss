@@ -40,11 +40,12 @@ $warning: #e37400;
 $dark: #1d1d1d;
 $dark-page: #121212;
 
+// custom accent and surface
 $primary-variant: #471ae8;
 $ui: #091d3a;
+$on-surface: #1a1d23;
 $surface: #eef0f2;
 $surface-variant: #e3e8f0;
-$on-surface: #1a1d23;
 
 // @DARK
 $primary-dark: #8ab4f8;
@@ -59,11 +60,12 @@ $warning-dark: #ffb300;
 $dark-dark: #26282a;
 $dark-page-dark: #1a1c1e;
 
+// custom accent and surface --dark
 $primary-variant-dark: #5335c0;
 $ui-dark: #091322;
+$on-surface-dark: #f1f3f4;
 $surface-dark: $dark;
 $surface-variant-dark: $dark;
-$on-surface-dark: #f1f3f4;
 
 $custom-brands: (
   "primary-variant": (
@@ -74,6 +76,10 @@ $custom-brands: (
     "auto": $ui,
     "dark": $ui-dark,
   ),
+  "on-surface": (
+    "auto": $on-surface,
+    "dark": $on-surface-dark,
+  ),
   "surface": (
     "auto": $surface,
     "dark": $surface-dark,
@@ -82,18 +88,14 @@ $custom-brands: (
     "auto": $surface-variant,
     "dark": $surface-variant-dark,
   ),
-  "on-surface": (
-    "auto": $on-surface,
-    "dark": $on-surface-dark,
-  ),
 );
 
 :root {
   --q-primary-variant: #{$primary-variant};
   --q-ui: #{$ui};
+  --q-on-surface: #{$on-surface};
   --q-surface: #{$surface};
   --q-surface-variant: #{$surface-variant};
-  --q-on-surface: #{$on-surface};
 }
 
 body.body--dark {
@@ -111,9 +113,9 @@ body.body--dark {
 
   --q-primary-variant: #{$primary-variant-dark};
   --q-ui: #{$ui-dark};
+  --q-on-surface: #{$on-surface-dark};
   --q-surface: #{$surface-dark};
   --q-surface-variant: #{$surface-variant-dark};
-  --q-on-surface: #{$on-surface-dark};
 }
 
 // use custom brand colors for components
