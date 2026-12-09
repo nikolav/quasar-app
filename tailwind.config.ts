@@ -57,9 +57,9 @@ export default {
 
             "primary-variant",
             "ui",
+            "on-surface",
             "surface",
             "surface-variant",
-            "on-surface",
           ],
           (res, color) => {
             res[color] =
