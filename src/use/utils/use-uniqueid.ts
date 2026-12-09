@@ -8,7 +8,7 @@ const nextid = (prefix = "") => `${prefix}${idGen()}`;
 export const useUniqueid = (prefix = "") => {
   const $$ = useUtils();
 
-  const id = shallowRef(nextid());
+  const id = shallowRef(nextid(prefix));
   return $$.core.cp(
     () => {
       id.value = nextid(prefix);
