@@ -107,3 +107,4 @@ blob-report/
 *.tmp
 *.temp
 
+src/assets/outline/www/*
