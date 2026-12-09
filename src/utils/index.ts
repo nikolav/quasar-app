@@ -34,6 +34,7 @@ import { resolved } from "./obs/resolved/resolved";
 import { StatusResult } from "../lib/status-result";
 import { hasOwn } from "./has-own/has-own";
 import { copy } from "./copy/copy";
+import { idGen } from "./id-gen/id-gen";
 
 export const utils = {
   // lodash
@@ -71,6 +72,7 @@ export const utils = {
   },
 
   // etc.
+  idGen,
   True: () => true,
   False: () => false,
   res: StatusResult.init.bind(StatusResult),
