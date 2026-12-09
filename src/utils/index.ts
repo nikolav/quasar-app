@@ -27,14 +27,15 @@ import values from "lodash-es/values";
 
 import { onDebug } from "./on-debug/on-debug";
 import { isPresent } from "./is-present/is-present";
-import { to$ } from "./obs/to-obs/to-obs";
-import { single$ } from "./obs/single/single";
-import { window$ } from "./obs/window/window";
-import { resolved } from "./obs/resolved/resolved";
-import { StatusResult } from "../lib/status-result";
 import { hasOwn } from "./has-own/has-own";
 import { copy } from "./copy/copy";
 import { idGen } from "./id-gen/id-gen";
+import { StatusResult } from "../lib/status-result";
+import { resolved } from "./obs/resolved/resolved";
+import { to$ } from "./obs/to-obs/to-obs";
+import { single$ } from "./obs/single/single";
+import { window$ } from "./obs/window/window";
+import { elRoot$ } from "./obs/dom/el-root";
 
 export const utils = {
   // lodash
@@ -81,10 +82,11 @@ export const utils = {
   cloned: structuredClone.bind(null),
 
   // streams
+  resolved,
   to$,
   single$,
   window$,
-  resolved,
+  elRoot$,
 };
 
 export type TCommonUtils = typeof utils;
