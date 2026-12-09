@@ -6,3 +6,4 @@ export * from "./streams.types";
 export * from "./element.types";
 export * from "./vue-directive.types";
 export * from "./store.types";
+export * from "./cash-dom.type";

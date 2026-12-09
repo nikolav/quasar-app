@@ -11,7 +11,14 @@ export default defineConfig((ctx) => {
     // app boot file (/src/boot)
     // --> boot files are part of "main.js"
     // https://v2.quasar.dev/quasar-cli-vite/boot-files
-    boot: ["i18n", "app-common-utils", "app-emitter", "app-config", "display"],
+    boot: [
+      "i18n",
+      "app-common-utils",
+      "app-emitter",
+      "app-config",
+      "display",
+      "cash-dom",
+    ],
 
     // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#css
     css: ["tailwind.css", "app.scss"],
