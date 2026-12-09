@@ -122,7 +122,7 @@ export default defineConfig((ctx) => {
       // directives: [],
 
       // Quasar plugins
-      plugins: ["Meta", "Screen", "Lang", "Dark"],
+      plugins: ["Meta", "Screen", "Lang", "Dark", "Loading", "Notify"],
     },
 
     // animations: "all", // --- includes all animations
